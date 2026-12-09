@@ -1,10 +1,13 @@
 {
+  "type": "module",
   "devDependencies": {
+    "cf": "1.0.0",
     "vitepress": "1.6.4"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "deploy": "vitepress build docs && cf deploy docs/.vitepress/dist"
   }
 }
