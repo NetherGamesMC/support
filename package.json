@@ -1,7 +1,7 @@
 {
   "type": "module",
   "devDependencies": {
-    "cf": "1.0.0",
+    "cf": "1.1.0",
     "vitepress": "1.6.4"
   },
   "scripts": {
